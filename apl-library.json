@@ -1,20 +1,20 @@
 {
-  "name": "zhinst_comms",
-  "package": "zhinst-comms",
-  "version": "1.0.0",
-  "title": "مكتبة zhinst_comms — مكتبة zhinst للغة APL للغة APL",
-  "description": "مكتبة zhinst للغة APL. كلمات عربية للغة APL تلف حزمة zhinst.",
-  "entry": "zhinst_comms_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zhinst-comms"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zhinst_comms"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zhinst_comms"
+ "name": "zhinst_comms",
+ "package": "zhinst-comms",
+ "version": "1.0.0",
+ "title": "مكتبة zhinst_comms للغة APL",
+ "description": "مكتبة zhinst للغة APL. كلمات عربية للغة APL تلف حزمة zhinst.",
+ "entry": "zhinst_comms_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zhinst-comms"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zhinst_comms"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zhinst_comms"
 }
